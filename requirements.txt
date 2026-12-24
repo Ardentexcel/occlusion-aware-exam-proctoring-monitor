@@ -4,4 +4,7 @@ numpy>=1.24.0,<2.0.0
 # Pin below 0.10.31 for mp.solutions.face_mesh on Python 3.9–3.12.
 # (src/landmark_detector.py also supports newer MediaPipe Tasks FaceLandmarker if installed.)
 mediapipe>=0.10.14,<0.10.30
+# Python 3.9 compatibility: newer jax uses Python 3.10+ match/case syntax.
+jax>=0.4.20,<0.4.31; python_version < "3.10"
+jaxlib>=0.4.20,<0.4.31; python_version < "3.10"
 python-dotenv>=1.0.0
