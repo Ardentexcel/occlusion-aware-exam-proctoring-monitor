@@ -1,0 +1,41 @@
+{
+  "session_started_utc": "2026-12-22T18:30:00+00:00",
+  "source": "sample_exam_clip.mp4",
+  "duration_sec": 300.0,
+  "stats": {
+    "total_frames": 9000,
+    "dropout_frames": 135,
+    "dropout_ratio": 0.015,
+    "brief_occlusions_bridged": 2,
+    "sustained_occlusions": 1,
+    "total_alerts": 3,
+    "alerts_by_type": {
+      "LOOKING_RIGHT": 1,
+      "REPEATED_NODDING": 1,
+      "FACE_OCCLUDED": 1
+    }
+  },
+  "events": [
+    {
+      "event_type": "LOOKING_RIGHT",
+      "timestamp_sec": 42.5,
+      "duration_sec": 3.8,
+      "severity": "MEDIUM",
+      "details": "Sustained looking right (yaw=+29.4 deg, pitch=+1.2 deg)"
+    },
+    {
+      "event_type": "REPEATED_NODDING",
+      "timestamp_sec": 128.0,
+      "duration_sec": 4.9,
+      "severity": "MEDIUM",
+      "details": "Detected 5 pitch reversals (>= 10 deg) within 5.0s window"
+    },
+    {
+      "event_type": "FACE_OCCLUDED",
+      "timestamp_sec": 215.2,
+      "duration_sec": 3.6,
+      "severity": "HIGH",
+      "details": "Sustained face occlusion / visibility loss (face_not_detected)"
+    }
+  ]
+}

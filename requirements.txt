@@ -1,0 +1,7 @@
+# Python dependencies
+opencv-python>=4.8.0,<4.12.0
+numpy>=1.24.0,<2.0.0
+# Pin below 0.10.31 for mp.solutions.face_mesh on Python 3.9–3.12.
+# (src/landmark_detector.py also supports newer MediaPipe Tasks FaceLandmarker if installed.)
+mediapipe>=0.10.14,<0.10.30
+python-dotenv>=1.0.0
